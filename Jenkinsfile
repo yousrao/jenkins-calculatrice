@@ -17,7 +17,7 @@ pipeline {
     }
     post {
         success {
-            echo 'Bravo, déploiement réussi !'
+            echo 'Bravo Yousra, automatisation réussie !'
         }
     }
 }
